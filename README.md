@@ -53,3 +53,9 @@ Some YouTube IDs begin with `-` (for example `--4Jh9x9XNw`). Read them as string
 | Test | 2025-11-01 – 2025-12-31 | 4,809 | 380 (7.9%) |
 
 The split follows from the `date` column.
+
+## License
+
+PAS is released under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). See [`LICENSE`](LICENSE). You may share and adapt the data for non-commercial purposes with appropriate credit.
+
+The license covers the files in this repository: identifiers, URLs, labels, and search-interest values. The linked news articles and YouTube videos remain the property of their respective owners and are subject to their original terms. News article URLs are derived from [GDELT](https://www.gdeltproject.org/), and search-interest data from [Google Trends](https://trends.google.com/).
